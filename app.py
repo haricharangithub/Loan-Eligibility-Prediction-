@@ -4,7 +4,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import classification_report, accuracy_score
 
 # Load dataset
-df = pd.read_csv(r"C:\Users\yenna\OneDrive\loan_eligibility.LEP.csv")  # Change to your correct CSV path
+df = pd.read_csv("loan_eligibility.LEP.csv")  # Change to your correct CSV path
 
 # Fill missing values (simple approach)
 for col in df.columns:
